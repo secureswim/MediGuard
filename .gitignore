@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+
+# ---- Secrets / environment ----
+.env
+*.env
+!.env.example
+!backend/.env.example
+
+# ---- Logs ----
+*.log
+backend.log
+uvicorn.log
+
+# ---- ML models & datasets (large binaries) ----
+Resources/
+*.pt
+*.pth
+*.whl
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- Misc scratch/junk ----
+.todo
+MANAGE_TODO
+TODO_PLAN_PLACEHOLDER.txt
